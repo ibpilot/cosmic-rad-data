@@ -232,7 +232,7 @@
       }
     ],
     "last_error": null,
-    "last_success": "2026-11-28T07:11:07Z",
+    "last_success": "2026-11-28T19:46:44Z",
     "satellites": {
       "primary": 18,
       "secondary": 19
@@ -242,7 +242,7 @@
       19
     ],
     "schema_version": 1,
-    "updated_at": "2026-11-28T07:11:07Z",
+    "updated_at": "2026-11-28T19:46:44Z",
     "version": "1.1.0"
   },
   "incomplete_days": [
@@ -285,7 +285,7 @@
     }
   ],
   "last_error": null,
-  "last_success": "2026-11-28T07:11:07Z",
+  "last_success": "2026-11-28T19:46:44Z",
   "satellites": {
     "primary": 18,
     "secondary": 19
@@ -295,6 +295,6 @@
     19
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-28T07:11:07Z",
+  "updated_at": "2026-11-28T19:46:44Z",
   "version": "1.1.0"
 }
