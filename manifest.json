@@ -96,12 +96,13 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
-    "days_complete": 95,
+    "days_complete": 96,
     "days_incomplete": 4,
     "first_day": "2026-08-30",
-    "last_day": "2026-12-05"
+    "last_day": "2026-12-06"
   },
   "differential": {
     "collector_version": "1.1.0",
@@ -201,12 +202,13 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
-      "days_complete": 95,
+      "days_complete": 96,
       "days_incomplete": 4,
       "first_day": "2026-08-30",
-      "last_day": "2026-12-05"
+      "last_day": "2026-12-06"
     },
     "incomplete_days": [
       {
@@ -247,8 +249,8 @@
         "updated_at": "2026-09-30T04:58:46Z"
       }
     ],
-    "last_error": null,
-    "last_success": "2026-12-06T20:11:01Z",
+    "last_error": "feed 7d/diff-secondary: Extra data: line 1 column 3786700 (char 3786699)",
+    "last_success": "2026-12-07T07:21:05Z",
     "satellite_changes": [
       {
         "day": "2026-12-06",
@@ -272,7 +274,7 @@
       19
     ],
     "schema_version": 1,
-    "updated_at": "2026-12-06T20:11:01Z",
+    "updated_at": "2026-12-07T07:21:05Z",
     "version": "1.1.0"
   },
   "incomplete_days": [
@@ -314,8 +316,8 @@
       "updated_at": "2026-09-30T04:58:46Z"
     }
   ],
-  "last_error": null,
-  "last_success": "2026-12-06T20:11:01Z",
+  "last_error": "feed 7d/secondary: Extra data: line 1 column 1698074 (char 1698073)",
+  "last_success": "2026-12-07T07:21:05Z",
   "satellite_changes": [
     {
       "day": "2026-12-06",
@@ -339,6 +341,6 @@
     19
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T20:11:01Z",
+  "updated_at": "2026-12-07T07:21:05Z",
   "version": "1.1.0"
 }
