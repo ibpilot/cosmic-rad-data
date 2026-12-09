@@ -98,12 +98,13 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
-    "days_complete": 97,
+    "days_complete": 98,
     "days_incomplete": 4,
     "first_day": "2026-08-30",
-    "last_day": "2026-12-07"
+    "last_day": "2026-12-08"
   },
   "differential": {
     "collector_version": "1.1.0",
@@ -205,12 +206,13 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "days_complete": 97,
+      "days_complete": 98,
       "days_incomplete": 4,
       "first_day": "2026-08-30",
-      "last_day": "2026-12-07"
+      "last_day": "2026-12-08"
     },
     "incomplete_days": [
       {
@@ -252,7 +254,7 @@
       }
     ],
     "last_error": null,
-    "last_success": "2026-12-08T17:56:58Z",
+    "last_success": "2026-12-09T03:34:04Z",
     "satellite_changes": [
       {
         "day": "2026-12-06",
@@ -276,7 +278,7 @@
       19
     ],
     "schema_version": 1,
-    "updated_at": "2026-12-08T17:56:58Z",
+    "updated_at": "2026-12-09T03:34:04Z",
     "version": "1.1.0"
   },
   "incomplete_days": [
@@ -319,7 +321,7 @@
     }
   ],
   "last_error": null,
-  "last_success": "2026-12-08T17:56:58Z",
+  "last_success": "2026-12-09T03:34:04Z",
   "satellite_changes": [
     {
       "day": "2026-12-06",
@@ -343,6 +345,6 @@
     19
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T17:56:58Z",
+  "updated_at": "2026-12-09T03:34:04Z",
   "version": "1.1.0"
 }
